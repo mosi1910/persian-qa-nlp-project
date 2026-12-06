@@ -1,6 +1,6 @@
-# 📘 Persian Question Answering with ParsBERT, LLaMA, and RAG
+#  Persian Question Answering with ParsBERT, LLaMA, and RAG
 
-## 📌 Overview
+##  Overview
 
 This repository presents the final project for the course **Fundamentals of Speech and Language Processing**.
 
@@ -16,7 +16,7 @@ All experiments were conducted using Google Colab and open-source models from Hu
 
 ---
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 The main goals of this project were:
 
@@ -28,28 +28,28 @@ The main goals of this project were:
 
 ---
 
-## 🧠 Models Used
+##  Models Used
 
-### 🔹 ParsBERT
+###  ParsBERT
 - Base model: HooshvareLab ParsBERT
 - Task: Extractive Question Answering
 - Training: Fine-tuning on PQuAD dataset
 
-### 🔹 LLaMA-3-8B
+###  LLaMA-3-8B
 - Format: 4-bit quantized
 - Evaluation modes:
   - Zero-Shot
   - Few-Shot
 - Fine-tuning: LoRA / QLoRA
 
-### 🔹 RAG System
+###  RAG System
 - Retriever: BM25 + Qdrant
 - Generator: LLaMA
 - Embedding model: multilingual-mpnet
 
 ---
 
-## 📊 Datasets
+##  Datasets
 
 The following datasets were used:
 
@@ -69,7 +69,7 @@ Split ratio:
 
 ---
 
-## 🛠️ Experimental Environment
+##  Experimental Environment
 
 All experiments were performed using:
 
@@ -84,32 +84,32 @@ GPU acceleration was used whenever available.
 
 ---
 
-## ⚙️ Methodology
+##  Methodology
 
-### 1️⃣ Data Preprocessing
+###  Data Preprocessing
 - Tokenization
 - Context-answer alignment
 - Sequence truncation
 - Feature formatting
 
-### 2️⃣ Fine-Tuning
+###  Fine-Tuning
 - Optimizer: AdamW
 - Epochs: Configurable
 - Batch size: Tuned
 - Learning rate scheduling
 
-### 3️⃣ Evaluation Metrics
+###  Evaluation Metrics
 Two main metrics were used:
 
 - Exact Match (EM)
 - F1-Score
 
-### 4️⃣ Parameter-Efficient Training
+###  Parameter-Efficient Training
 - LoRA applied to attention layers
 - Reduced memory usage
 - Faster convergence
 
-### 5️⃣ RAG Pipeline
+###  RAG Pipeline
 1. PDF extraction
 2. Text chunking
 3. Embedding generation
@@ -119,9 +119,9 @@ Two main metrics were used:
 
 ---
 
-## 📈 Experimental Results
+##  Experimental Results
 
-### 🔹 ParsBERT Fine-Tuning
+###  ParsBERT Fine-Tuning
 
 Performance was evaluated using EM and F1 after training on multiple video-based datasets.
 
@@ -129,7 +129,7 @@ Results demonstrated consistent improvements after fine-tuning.
 
 ---
 
-### 🔹 LLaMA Zero-Shot vs Few-Shot
+###  LLaMA Zero-Shot vs Few-Shot
 
 | Setting   | F1 Score | Exact Match |
 |-----------|----------|-------------|
@@ -140,7 +140,7 @@ Few-shot prompting significantly improved performance.
 
 ---
 
-### 🔹 RAG System
+###  RAG System
 
 Sample retrieval results:
 
@@ -158,7 +158,7 @@ The RAG pipeline improved answer relevance and fluency.
 
 ---
 
-## ⚠️ Code Availability
+##  Code Availability
 
 The original implementation was developed in Google Colab.
 
@@ -169,7 +169,7 @@ This repository serves as a documentation and results archive.
 ---
 
 
-## 📚 References
+##  References
 
 - PQuAD Dataset
 - PersianQA Dataset
@@ -180,7 +180,7 @@ This repository serves as a documentation and results archive.
 
 ---
 
-## ✅ Conclusion
+##  Conclusion
 
 This project demonstrates that:
 
